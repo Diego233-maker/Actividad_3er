@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestor de Tareas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="auth-section">
+        <h1>Sistema de Usuarios</h1>
+
+        <h2>Registro</h2>
+        <input type="email" id="registerCorreo" placeholder="Correo">
+        <input type="password" id="registerpasword" placeholder="Contraseña">
+        <button onclick="register()">Registrar</button>
+
+        <hr>
+
+        <h2>Iniciar Sesión</h2>
+        <input type="email" id="loginCorreo" placeholder="Correo">
+        <input type="password" id="loginpasword" placeholder="Contraseña">
+        <button onclick="login()">Entrar</button>
+    </div>
+
+    <div id="dashboard-section" style="display: none;">
+        <h1>Dashboard de Tareas</h1>
+        <button onclick="logout()">Cerrar Sesión</button>
+        
+        <hr>
+
+        <h2>Agregar Nueva Tarea</h2>
+        <input type="text" id="taskTitle" placeholder="Escribe una nueva tarea...">
+        <button onclick="createTask()">Guardar Tarea</button>
+
+        <h2>Mis Tareas</h2>
+        <ul id="taskList"></ul>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
